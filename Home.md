@@ -83,7 +83,7 @@ id8                       |       Teste do method DELETE
 </table>
 <br/>
 
-![](mobile_test_1.png)
+![](https://drive.google.com/file/d/1BIRTCIF79QM1cZuFATulgRIKJmC841fG/view?usp=sharing)
 
 #### 2.1.2 - Login com credenciais invalidas e validação da mensagem de erro
 
