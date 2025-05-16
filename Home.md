@@ -83,7 +83,7 @@ id8                       |       Teste do method DELETE
 </table>
 <br/>
 
-[Mobile-image-1](https://drive.google.com/file/d/1BIRTCIF79QM1cZuFATulgRIKJmC841fG/view?usp=sharing)
+[Mobile-image-1](https://drive.google.com/file/d/1-womW0HY57VXUA-o9ma8s41oELZXKytb/view?usp=sharing)
 
 #### 2.1.2 - Login com credenciais invalidas e validação da mensagem de erro
 
@@ -228,7 +228,7 @@ id8                       |       Teste do method DELETE
 </table>
 <br/>
 
-![](mobile_test_2.png)
+[mobile-teste-2](https://drive.google.com/file/d/1BIRTCIF79QM1cZuFATulgRIKJmC841fG/view?usp=sharing)
 
 ### 2.3 Use Case id3 (Login no site)
 
@@ -422,7 +422,7 @@ id8                       |       Teste do method DELETE
 </table>
 <br/>
 
-![](Web_Test.png)
+[Web-test](https://drive.google.com/file/d/1yv-t3IeJXFXdYdcstryWnuPwPDIX6isO/view?usp=sharing)
 
 ### 2.5 Use Case id5 (Teste do method GET)
 
@@ -667,7 +667,7 @@ id8                       |       Teste do method DELETE
 </table>
 <br/>
 
-![](API_Test.png)
+[API-test](https://drive.google.com/file/d/1DGHWO5nGpY_dIy0IW9dHxz87kcMTGjcL/view?usp=sharing)
 
 ## 3 Tipos de teste
 ### 3.1- Testes funcionais
